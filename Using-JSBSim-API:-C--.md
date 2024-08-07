@@ -149,3 +149,9 @@ int main(int argc, char **argv)
 ```bash
 .\run.exe scripts\737_test.xml
 ```
+
+## 3. API Reference
+
+- About the JSBSim API Reference, please refer to the following documentations:
+  - [JSBSim C++ API documentation](https://jsbsim-team.github.io/jsbsim/)
+  - [JSBSim Reference Manual (Page 152 - 155)](https://jsbsim.sourceforge.net/JSBSimReferenceManual.pdf#page=152)
