@@ -149,7 +149,7 @@ int main(int argc, char **argv)
 - Then, run the test script as following:
 
 ```bash
-.\run.exe scripts\737_test.xml
+.\run.exe
 ```
 
 ## 3. API Reference
