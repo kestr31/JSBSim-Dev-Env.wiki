@@ -51,9 +51,9 @@ g++ -o run run.cpp -I<DIRECTORY_TO_THE_JSBSIM_REPO>/build/src -L<DIRECTORY_TO_TH
 - Then, run the test script as following:
 
 ```bash
-LD_LIBRARY_PATH=${LD_LIBRARY_PATH}:<DIRECTORY_TO_THE_JSBSIM_REPO>/build/src ./run scripts/c1723.xml
+LD_LIBRARY_PATH=${LD_LIBRARY_PATH}:<DIRECTORY_TO_THE_JSBSIM_REPO>/build/src ./run
 # EXAMPLE COMMAND:
-# LD_LIBRARY_PATH=${LD_LIBRARY_PATH}:<DIRECTORY_TO_THE_JSBSIM_REPO>/build/src ./run scripts/c1723.xml
+# LD_LIBRARY_PATH=${LD_LIBRARY_PATH}:<DIRECTORY_TO_THE_JSBSIM_REPO>/build/src ./run
 ```
 
 ## 2. Windows
