@@ -54,6 +54,8 @@ g++ -o run run.cpp -I<DIRECTORY_TO_THE_JSBSIM_REPO>/build/src -L<DIRECTORY_TO_TH
 LD_LIBRARY_PATH=${LD_LIBRARY_PATH}:<DIRECTORY_TO_THE_JSBSIM_REPO>/build/src ./run
 # EXAMPLE COMMAND:
 # LD_LIBRARY_PATH=${LD_LIBRARY_PATH}:<DIRECTORY_TO_THE_JSBSIM_REPO>/build/src ./run
+# IN CASE YOU USED SGPath(argv[1]) AS AN INPUT
+# LD_LIBRARY_PATH=${LD_LIBRARY_PATH}:<DIRECTORY_TO_THE_JSBSIM_REPO>/build/src ./run scripts/c1723.xml
 ```
 
 ## 2. Windows
@@ -150,6 +152,8 @@ int main(int argc, char **argv)
 
 ```bash
 .\run.exe
+# IN CASE YOU USED SGPath(argv[1]) AS AN INPUT
+# .\run.exe scripts\c1723.xml
 ```
 
 ## 3. API Reference
