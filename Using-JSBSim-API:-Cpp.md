@@ -18,7 +18,8 @@
 int main(int argc, char **argv)
 {
   JSBSim::FGFDMExec FDMExec;
-  FDMExec.LoadScript(SGPath(argv[1]));
+  FDMExec.LoadScript(SGPath("scripts/c1723.xml"));
+  // FDMExec.LoadScript(SGPath(argv[1]));
   FDMExec.RunIC();
   bool result = true;
   while (result)
@@ -74,7 +75,8 @@ LD_LIBRARY_PATH=${LD_LIBRARY_PATH}:<DIRECTORY_TO_THE_JSBSIM_REPO>/build/src ./ru
 int main(int argc, char **argv)
 {
   JSBSim::FGFDMExec FDMExec;
-  FDMExec.LoadScript(SGPath(argv[1]));
+  FDMExec.LoadScript(SGPath("scripts/c1723.xml"));
+  // FDMExec.LoadScript(SGPath(argv[1]));
   FDMExec.RunIC();
   bool result = true;
   while (result)
